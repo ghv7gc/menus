@@ -8,3 +8,13 @@
 - `stay/` — The Stay Pyramids Inn
 
 الموقع: https://ghv7gc.github.io/menus/
+
+## إزاي تعدّل
+
+كل مكان في مجلد، وصفحته `index.html` (ملف واحد فيه كل حاجة: التصميم والبيانات). تعدّل الملف، تعمل commit وpush على `main`، والـGitHub Pages بينشر لوحده في أقل من دقيقة.
+
+```bash
+git add <المكان>/index.html && git commit -m "..." && git push origin main
+```
+
+بعد الرفع اتأكد إن اللينك رجع 200 والمحتوى مطابق للملف اللي على جهازك (مش بس إن الصفحة فتحت).
