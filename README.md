@@ -6,6 +6,7 @@
 - `jc-cafe/` — JC CAFE
 - `vittorios/` — Vittorio's
 - `stay/` — The Stay Pyramids Inn
+- `cairo1905/` — Cairo 1905
 
 الموقع: https://ghv7gc.github.io/menus/
 
