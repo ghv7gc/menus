@@ -7,6 +7,7 @@
 - `vittorios/` — Vittorio's
 - `stay/` — The Stay Pyramids Inn
 - `cairo1905/` — Cairo 1905
+- `acacia/` — Acacia — Villa Belle Époque
 
 الموقع: https://ghv7gc.github.io/menus/
 
@@ -21,4 +22,3 @@ git add <المكان>/index.html && git commit -m "..." && git push origin main
 ```
 
 بعد الرفع اتأكد إن اللينك رجع 200 والمحتوى مطابق للملف اللي على جهازك (مش بس إن الصفحة فتحت).
-- `acacia/` — Acacia
