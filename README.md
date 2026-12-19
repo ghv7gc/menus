@@ -21,3 +21,4 @@ git add <المكان>/index.html && git commit -m "..." && git push origin main
 ```
 
 بعد الرفع اتأكد إن اللينك رجع 200 والمحتوى مطابق للملف اللي على جهازك (مش بس إن الصفحة فتحت).
+- `acacia/` — Acacia
